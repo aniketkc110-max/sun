@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aniket Chaudhari</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=DM+Sans:wght@400;500&display=swap">
+<style>
+:root{--bg:#0a1128;--bg2:#101a3a;--blue:#5fb3e8;--orange:#ff9e64;--text:#fff;--mute:#b4c2de;--line:rgba(95,179,232,.25);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',system-ui,sans-serif;line-height:1.7;cursor:none}
+@media(hover:none){body{cursor:auto}}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:0}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:14px 5vw;background:rgba(10,17,40,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav b{font-family:Sora,sans-serif;font-weight:800;font-size:1.2rem;color:var(--orange);white-space:nowrap}
+nav div{display:flex;gap:20px;overflow-x:auto}
+nav a{color:var(--text);text-decoration:none;font-size:.95rem;white-space:nowrap;transition:color .2s}
+nav a:hover{color:var(--blue)}
+a:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+main{position:relative;z-index:1}
+section{max-width:1040px;margin:0 auto;padding:90px 5vw}
+h1,h2,h3{font-family:Sora,sans-serif}
+.sec{display:flex;align-items:baseline;gap:16px;margin-bottom:34px}
+.sec span{font:800 1.1rem Sora,sans-serif;color:var(--orange)}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;color:var(--blue)}
+p{color:var(--mute);max-width:70ch}
+p+p{margin-top:14px}
+.hero{min-height:90vh;display:flex;align-items:center;gap:56px;flex-wrap:wrap-reverse}
+.hero .txt{flex:1 1 340px}
+.tag{color:var(--blue);font-size:1.05rem;margin-bottom:16px}
+h1{font-size:clamp(3rem,10vw,6.2rem);font-weight:800;line-height:1;letter-spacing:-.03em}
+h1 span{display:block;color:var(--orange)}
+.meta{margin-top:24px;color:var(--mute);font-size:1.1rem}
+.btn{display:inline-block;margin-top:30px;padding:13px 28px;border-radius:999px;background:var(--orange);color:#0a1128;font-weight:600;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.scroll{margin-top:22px;color:var(--mute);font-size:.9rem}
+.photo{width:min(320px,72vw);aspect-ratio:3/4;border-radius:22px;border:3px solid var(--blue);box-shadow:12px 12px 0 rgba(255,158,100,.25),0 0 60px rgba(95,179,232,.3);overflow:hidden;background:var(--bg2)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:36px}
+.fact{padding:16px 20px;background:var(--bg2);border-left:4px solid var(--orange);border-radius:0 10px 10px 0}
+.fact small{display:block;color:var(--blue);font-size:.85rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:24px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--orange);transform:translateY(-4px)}
+.card h3{font-size:1.15rem;margin-bottom:6px}
+.card p{font-size:.95rem}
+h3.sub{font-size:1.15rem;color:var(--orange);margin:34px 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:9px 18px;border:1px solid var(--line);border-radius:999px;background:var(--bg2)}
+.chip.o{border-color:rgba(255,158,100,.5)}
+.big{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:32px}
+.big h3{font-size:1.6rem}
+.big .kicker{color:var(--blue);margin:4px 0 20px}
+.link{display:inline-block;margin-top:24px;padding:10px 22px;border:1px solid var(--orange);border-radius:999px;color:var(--orange);font-size:.95rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin-bottom:28px}
+.step{padding:18px;background:var(--bg2);border-top:3px solid var(--blue);border-radius:10px}
+.step b{display:block;color:var(--orange);font:800 1.4rem Sora,sans-serif}
+.ach{border-top:3px solid var(--orange)}
+.ach .big1{font:800 1.3rem Sora,sans-serif;color:var(--orange);margin-top:10px}
+.contact a{color:var(--text);text-decoration:none;font-size:1.2rem}
+.contact a:hover{color:var(--orange)}
+.contact small{color:var(--blue);display:block;margin-top:18px}
+footer{position:relative;z-index:1;text-align:center;padding:44px 5vw;border-top:1px solid var(--line);color:var(--mute)}
+footer b{display:block;color:var(--text);font:800 1.2rem Sora,sans-serif}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="sky"></canvas>
+<nav>
+  <b>Aniket</b>
+  <div><a href="#about">About</a><a href="#interests">Interests</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#projects">Projects</a><a href="#design">Design Thinking</a><a href="#achievements">Achievements</a><a href="#impact">Impact</a><a href="#goals">Goals</a><a href="#contact">Contact</a></div>
+</nav>
+<main>
+  <section class="hero" id="home">
+    <div class="txt">
+      <p class="tag">Technical Master • Student • Innovator</p>
+      <h1>Aniket<span>Chaudhari</span></h1>
+      <p class="meta">8th Standard<br>13 Years<br>Amba School For Excellence</p>
+      <a class="btn" href="#projects">View My Work</a>
+      <p class="scroll">Scroll to explore</p>
+    </div>
+    <div class="photo"><img src="aniket_photo.PNG" alt="Aniket Chaudhari"></div>
+  </section>
+
+  <section id="about">
+    <div class="sec"><span>01</span><h2>About Me</h2></div>
+    <p>Curious learner passionate about Mathematics and Science. I love reading books and comics, exploring new ideas through educational content, and applying knowledge in real-world scenarios.</p>
+    <p>I believe hard work and discipline are essential for success. I am committed to becoming a well-rounded individual and making meaningful contributions to society.</p>
+    <div class="facts">
+      <div class="fact"><small>Name</small>Aniket Chaudhari</div>
+      <div class="fact"><small>Age</small>13 Years</div>
+      <div class="fact"><small>Grade</small>8th Standard</div>
+      <div class="fact"><small>School</small>Amba School For Excellence</div>
+    </div>
+  </section>
+
+  <section id="interests">
+    <div class="sec"><span>02</span><h2>Interests</h2></div>
+    <div class="grid">
+      <div class="card"><h3>Chess</h3><p>Strategic thinking &amp; planning</p></div>
+      <div class="card"><h3>Playing Sitar</h3><p>Classical Indian music</p></div>
+      <div class="card"><h3>Reading Comics</h3><p>Exploring creative stories</p></div>
+      <div class="card"><h3>Robotics</h3><p>Building &amp; programming</p></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="sec"><span>03</span><h2>My Skills</h2></div>
+    <h3 class="sub" style="margin-top:0">Technical Skills</h3>
+    <div class="chips"><span class="chip">3D Design</span><span class="chip">Product Design</span><span class="chip">Design Thinking</span></div>
+    <h3 class="sub">Human Skills</h3>
+    <div class="chips"><span class="chip o">Creativity</span><span class="chip o">Communication</span><span class="chip o">Leadership</span><span class="chip o">Problem Solving</span><span class="chip o">Presentation Skills</span><span class="chip o">Self-Discipline</span></div>
+  </section>
+
+  <section id="journey">
+    <div class="sec"><span>04</span><h2>My Learning Journey</h2></div>
+    <div class="big">
+      <h3>Zero2Maker Program</h3>
+      <p class="kicker">Zero2Maker Maker Space · Where ideas become reality</p>
+      <p>I learned many things in Zero2Maker. First I learned Ideation — the process of generating creative ideas to solve real problems.</p>
+      <p>Then I learned how to go from 2D to 3D design. 2D shapes have only length and width, while 3D shapes have length, width, and height. Through this program, I developed many technical skills.</p>
+      <div class="chips" style="margin-top:24px"><span class="chip">Ideation</span><span class="chip">2D to 3D Design</span><span class="chip">Prototyping</span><span class="chip">Technical Skills</span></div>
+      <span class="link">View my profile</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="sec"><span>05</span><h2>Projects</h2></div>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+      <div class="big">
+        <p class="kicker" style="margin:0">SWAYAM-PAK L.C.01</p>
+        <h3>SWAYAM-PAK L.C.</h3>
+        <p style="margin-top:16px">In this project, we prepared food for all hostel students and staff. We planned dinner in 15 minutes, then cooked with staff under challenging conditions — like using only sign language and handling sudden team changes.</p>
+        <p>This experience taught me how to stay calm under pressure and make quick decisions. Working together as a team, we learned that clear communication and trust are the foundation of any successful project, even when faced with unexpected challenges.</p>
+        <div class="chips" style="margin-top:22px"><span class="chip">Decision Making</span><span class="chip">Team Work</span><span class="chip">Adaptability</span></div>
+        <span class="link">View on Zero2Maker</span>
+      </div>
+      <div class="big">
+        <p class="kicker" style="margin:0">OUTING L.T.M02</p>
+        <h3>OUTING L.T.M</h3>
+        <p style="margin-top:16px">We planned and executed an outing trip. Our biggest learning was overcoming the communication gap. Through staff feedback, I developed key skills in managing real-world group activities.</p>
+        <p>Planning every detail — from route to time management — helped me understand how leadership works in real life. This project showed me that a good plan, combined with flexibility and teamwork, can turn any challenge into a memorable learning experience.</p>
+        <div class="chips" style="margin-top:22px"><span class="chip">Time Management</span><span class="chip">Problem Solving</span><span class="chip">Crisis Management</span></div>
+        <span class="link">View on Zero2Maker</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="design">
+    <div class="sec"><span>06</span><h2>Design Thinking &amp; Innovation</h2></div>
+    <div class="steps">
+      <div class="step"><b>1</b>Understand</div><div class="step"><b>2</b>Empathize</div><div class="step"><b>3</b>Ideate</div>
+      <div class="step"><b>4</b>Prototype</div><div class="step"><b>5</b>Test</div><div class="step"><b>6</b>Improve</div>
+    </div>
+    <p>I think of many different ideas, share them freely, discuss them with others, and then choose the best idea to solve the problem. This process helps create the best solutions through collaboration and iteration.</p>
+  </section>
+
+  <section id="achievements">
+    <div class="sec"><span>07</span><h2>Achievements</h2></div>
+    <div class="grid">
+      <div class="card ach"><h3>JNV EXAM - 2024</h3><p>Patan</p><div class="big1">1st Place</div></div>
+      <div class="card ach"><h3>VIKAS VARTUL - 2025</h3><p>7th STD</p><div class="big1">1st Place</div></div>
+      <div class="card ach"><h3>CET - 2024</h3><p>Patan</p><div class="big1" style="color:var(--blue)">Participant</div></div>
+      <div class="card ach"><h3>ANNUAL DAY - 2025</h3><p>Robotics</p><div class="big1" style="color:var(--blue)">Participant</div></div>
+    </div>
+  </section>
+
+  <section id="impact">
+    <div class="sec"><span>08</span><h2>Community Impact</h2></div>
+    <p>In my classroom, I introduced a structured leadership system. I established roles like Class Leader to manage overall operations and Class Monitor to maintain discipline and silence.</p>
+    <div class="grid" style="margin-top:30px">
+      <div class="card"><h3>Leader System</h3><p>Organized classroom management with designated leaders</p></div>
+      <div class="card"><h3>Department Structure</h3><p>Created departments like softboard and cupboard maintenance</p></div>
+      <div class="card"><h3>Student Collaboration</h3><p>Many students work together across departments</p></div>
+    </div>
+  </section>
+
+  <section id="goals">
+    <div class="sec"><span>09</span><h2>Future Goals</h2></div>
+    <div class="big">
+      <h3>Engineer &amp; Innovator</h3>
+      <p style="margin-top:14px">I want to become an engineer and innovator who builds technology that solves real-world problems and makes people's lives better. I want to create robots, smart devices, and AI systems that help society and inspire other students to become makers and inventors.</p>
+      <h3 class="sub">Skills I Want to Learn</h3>
+      <div class="chips"><span class="chip o">Public Speaking</span><span class="chip o">Presentation Skills</span><span class="chip o">Teamwork</span><span class="chip o">Leadership</span><span class="chip o">Problem-Solving</span><span class="chip o">Critical Thinking</span></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="sec"><span>10</span><h2>Get In Touch</h2></div>
+    <div class="big contact">
+      <small style="margin-top:0">Email</small><a href="mailto:aniketkc110@gmail.com">aniketkc110@gmail.com</a>
+      <small>Phone</small><a href="tel:+919925641188">+91 9925641188</a><br><a href="tel:+919727825424">+91 9727825424</a>
+    </div>
+  </section>
+</main>
+<footer><b>Aniket Chaudhari</b>Student • Learner • Developer</footer>
+
+<script>
+(function(){
+  var c=document.getElementById('sky'),x=c.getContext('2d'),W,H,stars=[],trail=[],m={x:-99,y:-99};
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function size(){W=c.width=innerWidth;H=c.height=innerHeight;stars=[];for(var i=0;i<Math.min(140,W*H/9000);i++)stars.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.4+.3,p:Math.random()*6.28})}
+  size();addEventListener('resize',size);
+  addEventListener('pointermove',function(e){m.x=e.clientX;m.y=e.clientY;if(!reduce)for(var i=0;i<2;i++)trail.push({x:m.x,y:m.y,vx:(Math.random()-.5)*1.4,vy:(Math.random()-.5)*1.4,l:1,o:Math.random()<.4})});
+  function draw(t){
+    x.clearRect(0,0,W,H);
+    stars.forEach(function(s){x.globalAlpha=reduce?.6:.35+.35*Math.sin(t/900+s.p);x.fillStyle='#cfe6ff';x.beginPath();x.arc(s.x,s.y,s.r,0,6.28);x.fill()});
+    for(var i=trail.length-1;i>=0;i--){var p=trail[i];p.x+=p.vx;p.y+=p.vy;p.l-=.025;if(p.l<=0){trail.splice(i,1);continue}x.globalAlpha=p.l;x.fillStyle=p.o?'#ff9e64':'#5fb3e8';x.beginPath();x.arc(p.x,p.y,2.6*p.l,0,6.28);x.fill()}
+    if(m.x>0){var g=x.createRadialGradient(m.x,m.y,0,m.x,m.y,22);g.addColorStop(0,'rgba(255,255,255,.95)');g.addColorStop(.35,'rgba(95,179,232,.6)');g.addColorStop(1,'rgba(95,179,232,0)');x.globalAlpha=1;x.fillStyle=g;x.beginPath();x.arc(m.x,m.y,22,0,6.28);x.fill()}
+    requestAnimationFrame(draw)
+  }
+  requestAnimationFrame(draw);
+})();
+</script>
+</body>
+</html>
